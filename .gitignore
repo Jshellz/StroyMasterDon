@@ -1,4 +1,35 @@
-.idea
-.vscode
-.venv
+# Python / venv
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Django
+staticfiles/
+media/
+*.sqlite3
+db.sqlite3
+
+# env / секреты
 .env
+.env.*
+*.pem
+certbot/
+
+# git / IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+nginx/
